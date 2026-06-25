@@ -1,0 +1,75 @@
+product_id,brand,category,price,is_smart,gender,warranty_months
+PRD1001,Fastrack,Sports/Youth,2059,0,Male,12
+PRD1002,Fastrack,Sports/Youth,2912,1,Unisex,12
+PRD1003,Fastrack,Sports/Youth,2814,1,Male,24
+PRD1004,Fastrack,Sports/Youth,1756,1,Female,12
+PRD1005,Fastrack,Sports/Youth,2517,0,Unisex,24
+PRD1006,Fastrack,Sports/Youth,2157,1,Unisex,12
+PRD1007,Fastrack,Sports/Youth,2613,0,Female,12
+PRD1008,Fastrack,Sports/Youth,2472,0,Unisex,24
+PRD1009,Fastrack,Sports/Youth,878,1,Unisex,12
+PRD1010,Fastrack,Sports/Youth,3395,0,Male,24
+PRD1011,Fastrack,Sports/Youth,2190,1,Male,12
+PRD1012,Fastrack,Sports/Youth,1572,1,Male,12
+PRD1013,Fastrack,Sports/Youth,2358,0,Female,24
+PRD1014,Fastrack,Sports/Youth,3460,0,Male,12
+PRD1015,Sonata,Economy/Analog,897,0,Female,12
+PRD1016,Sonata,Economy/Analog,800,0,Male,12
+PRD1017,Sonata,Economy/Analog,1374,0,Male,12
+PRD1018,Sonata,Economy/Analog,1466,0,Unisex,24
+PRD1019,Sonata,Economy/Analog,800,0,Unisex,12
+PRD1020,Sonata,Economy/Analog,1529,0,Male,24
+PRD1021,Sonata,Economy/Analog,888,0,Male,12
+PRD1022,Sonata,Economy/Analog,1177,0,Unisex,12
+PRD1023,Sonata,Economy/Analog,1080,0,Unisex,12
+PRD1024,Sonata,Economy/Analog,1181,0,Male,24
+PRD1025,Sonata,Economy/Analog,1039,0,Unisex,12
+PRD1026,Sonata,Economy/Analog,800,0,Unisex,24
+PRD1027,Sonata,Economy/Analog,1350,0,Female,12
+PRD1028,Raga,Women/Fashion,8816,0,Female,12
+PRD1029,Raga,Women/Fashion,5844,0,Female,12
+PRD1030,Raga,Women/Fashion,4776,0,Female,12
+PRD1031,Raga,Women/Fashion,3801,0,Female,12
+PRD1032,Raga,Women/Fashion,4461,0,Female,12
+PRD1033,Raga,Women/Fashion,4686,0,Female,12
+PRD1034,Raga,Women/Fashion,4865,0,Female,12
+PRD1035,Raga,Women/Fashion,6469,0,Female,12
+PRD1036,Raga,Women/Fashion,6445,0,Female,12
+PRD1037,Raga,Women/Fashion,6371,1,Female,12
+PRD1038,Raga,Women/Fashion,7189,0,Female,12
+PRD1039,Raga,Women/Fashion,1502,0,Female,12
+PRD1040,Raga,Women/Fashion,9460,1,Female,12
+PRD1041,Octane,Chronograph/Sports,5995,0,Male,12
+PRD1042,Octane,Chronograph/Sports,11460,0,Male,12
+PRD1043,Octane,Chronograph/Sports,6766,0,Male,12
+PRD1044,Octane,Chronograph/Sports,10307,0,Male,12
+PRD1045,Octane,Chronograph/Sports,8022,0,Male,12
+PRD1046,Octane,Chronograph/Sports,7086,0,Male,12
+PRD1047,Octane,Chronograph/Sports,9551,1,Male,12
+PRD1048,Octane,Chronograph/Sports,7597,1,Male,24
+PRD1049,Titan Smart,Smartwatch,6416,1,Female,12
+PRD1050,Titan Smart,Smartwatch,11723,1,Female,24
+PRD1051,Titan Smart,Smartwatch,12501,1,Unisex,24
+PRD1052,Titan Smart,Smartwatch,9957,1,Female,12
+PRD1053,Titan Smart,Smartwatch,12061,1,Female,24
+PRD1054,Titan Smart,Smartwatch,14865,1,Unisex,12
+PRD1055,Titan Smart,Smartwatch,9951,1,Unisex,12
+PRD1056,Titan Smart,Smartwatch,9452,1,Unisex,24
+PRD1057,Titan Smart,Smartwatch,6620,1,Male,12
+PRD1058,Titan Smart,Smartwatch,12814,1,Male,24
+PRD1059,Titan Smart,Smartwatch,12231,1,Unisex,12
+PRD1060,Titan Smart,Smartwatch,9410,1,Female,12
+PRD1061,Titan Smart,Smartwatch,17851,1,Unisex,24
+PRD1062,Nebula,Luxury/Solid Gold,94064,0,Female,12
+PRD1063,Nebula,Luxury/Solid Gold,109197,0,Female,12
+PRD1064,Nebula,Luxury/Solid Gold,92815,0,Female,12
+PRD1065,Nebula,Luxury/Solid Gold,101422,0,Male,12
+PRD1066,Nebula,Luxury/Solid Gold,57627,0,Male,24
+PRD1067,Nebula,Luxury/Solid Gold,96746,0,Male,12
+PRD1068,Nebula,Luxury/Solid Gold,60710,0,Unisex,12
+PRD1069,Nebula,Luxury/Solid Gold,110451,0,Female,12
+PRD1070,Nebula,Luxury/Solid Gold,110413,0,Male,12
+PRD1071,Nebula,Luxury/Solid Gold,123620,0,Unisex,12
+PRD1072,Nebula,Luxury/Solid Gold,114541,0,Male,12
+PRD1073,Nebula,Luxury/Solid Gold,164439,0,Male,12
+PRD1074,Nebula,Luxury/Solid Gold,38982,0,Female,12
